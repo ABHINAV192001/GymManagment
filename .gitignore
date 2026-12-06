@@ -34,3 +34,29 @@ tmp/
 Upload/
 *.csv
 # *.json
+
+# Environment Secrets
+application-dev.yml
+application-prod.yml
+*.env
+
+# Eclipse build artifacts
+bin/
+.metadata/
+.settings/
+.apt_generated/
+
+# Raw Seed Data & Local DBs
+FOOD/
+scratch/
+frontend/public/exercises/
+*.db
+*.class
+temp.java
+old_dataseeder*.txt
+
+# Local Keys and Scripts (Do Not Commit)
+imp file/
+*.key
+oci_retry_launch.sh
+

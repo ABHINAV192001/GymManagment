@@ -8,7 +8,7 @@ import org.springframework.stereotype.Service;
 import java.time.LocalDateTime;
 import java.util.List;
 
-@Service
+@Service("userManagementChatService")
 public class ChatService {
 
     @Autowired
@@ -20,7 +20,6 @@ public class ChatService {
                 .receiverId(receiverId)
                 .senderRole(senderRole)
                 .content(content)
-                .timestamp(LocalDateTime.now())
                 .isRead(false)
                 .build();
         return messageRepository.save(message);
